@@ -1,0 +1,25 @@
+{
+  "__version__": "1.0.6",
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "PLAYER"
+      },
+      {
+        "index": 2,
+        "name": "ENEMY"
+      },
+      {
+        "index": 3,
+        "name": "BULLET"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 15,
+      "1": 5,
+      "2": 11,
+      "3": 5
+    }
+  }
+}
